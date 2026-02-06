@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Core/">
+    <Project Path="Core/Net.Db.LiteDb.Core.Domain/Net.Db.LiteDb.Core.Domain.csproj" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="Infrastructure/Net.Db.LiteDb.Infrastructure.Persistence/Net.Db.LiteDb.Infrastructure.Persistence.csproj" Id="c72faff2-2417-4982-93d0-3b9b7f1c1a77" />
+  </Folder>
+  <Project Path="Net.Db.LiteDb/Net.Db.LiteDb.csproj" />
+</Solution>
